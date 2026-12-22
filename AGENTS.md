@@ -10,7 +10,9 @@ WeaponSwap addon (`../WeaponSwap`): keep working when that table is missing.
    change adds a weapon source, a poison rule or a hide condition, add its case. The
    pre-commit hook in `.githooks/` runs it too (enable per clone:
    `git config core.hooksPath .githooks`), and so does `.github/workflows/test.yml` on every
-   push and pull request.
+   push and pull request. After changing which buttons a weapon gets or how they are laid out,
+   also run `uv run tests/mutate.py`, by hand only: it plants bugs and names the ones the test
+   misses. Add a bug there for each new rule.
 2. Commit it, without asking.
 3. Copy `RoguePoison.lua` and `RoguePoison.toc` to
    `C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns\RoguePoison\`
@@ -52,9 +54,20 @@ await fetch('/_api/projects/description/1817450', {method: 'PUT', credentials: '
 ```
 
 The fetched length must match the pushed file (raw.githubusercontent.com caches for a few minutes).
-GET the same URL to read it back, then open https://www.curseforge.com/wow/addons/rogue-poison:
-the headings, lists and images render, with no literal tags. The comments are on its `/comments`
-page, readable from the same browser.
+The PUT's response holds the saved text; a GET of the same URL can return the old one for some
+seconds after it. Then open https://www.curseforge.com/wow/addons/rogue-poison: the headings,
+lists and images render, with no literal tags.
+
+## CurseForge comments
+
+They are on the project's `/comments` page, in the same browser. Read them with
+`preview_evaluate` on `document.body.innerText`, from `Comments\n(`: a snapshot of that page is mostly
+the site's menus. Post only a text Rafael asked to post:
+
+1. Read the thread first: he may have answered already.
+2. Click the comment's `Reply`. A second `textarea#post-comment-text` opens, holding `@<user> `.
+3. Fill that one, keeping the mention, and click the second button named exactly `Post`.
+4. "Your reply was posted." shows, and the reply is in the thread.
 
 ## Debug log
 
