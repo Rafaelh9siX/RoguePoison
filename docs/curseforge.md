@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/RafaelHGOliveira/RoguePoison/main/Media/logo-256.png" width="256" height="256" alt="Rogue Poison"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Rafaelh9siX/RoguePoison/main/Media/logo-256.png" width="256" height="256" alt="Rogue Poison"></p>
 
 *Never fight with a dry blade again.*
 
@@ -44,7 +44,7 @@ WoW Forever (1.60.1). Other Classic clients are untested.
 
 ## Feedback and source
 
-Bug reports, ideas and source code: [github.com/RafaelHGOliveira/RoguePoison](https://github.com/RafaelHGOliveira/RoguePoison). MIT license.
+Bug reports, ideas and source code: [github.com/Rafaelh9siX/RoguePoison](https://github.com/Rafaelh9siX/RoguePoison). MIT license.
 
 ## Support
 
