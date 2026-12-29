@@ -46,7 +46,7 @@ tag. After the push, update the page from a T3 browser tab on `https://authors.c
 where Rafael's CurseForge session lives (an SSO login page means he logs in there first):
 
 ```js
-const html = await (await fetch('https://raw.githubusercontent.com/RafaelHGOliveira/RoguePoison/main/docs/curseforge.html', {cache: 'no-store'})).text();
+const html = await (await fetch('https://raw.githubusercontent.com/Rafaelh9siX/RoguePoison/main/docs/curseforge.html', {cache: 'no-store'})).text();
 await fetch('/_api/projects/description/1817450', {method: 'PUT', credentials: 'include',
   headers: {'Content-Type': 'application/json'}, body: JSON.stringify({description: html, descriptionType: 1})});
 ```
